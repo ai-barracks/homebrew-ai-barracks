@@ -1,8 +1,8 @@
 class AiBarracks < Formula
   desc "Git-native AI agent workspace with session tracking and persistent memory"
   homepage "https://github.com/ai-barracks/ai-barracks"
-  url "https://github.com/ai-barracks/ai-barracks/archive/refs/tags/v1.21.0.tar.gz"
-  sha256 "005594a22fd83ff1a3aff4cb3fa8ee14df2f3ffcc33d92bcd670be73c80f1050"
+  url "https://github.com/ai-barracks/ai-barracks/archive/refs/tags/v1.22.0.tar.gz"
+  sha256 "981bd17acbbd239e4502a1d6549f51a984c8dd381cf9d1fc15f3bef6e31a8506"
   license "MIT"
 
   depends_on "jq"
@@ -21,7 +21,6 @@ class AiBarracks < Formula
     system bin/"aib", "version"
     ENV["AIB_REGISTRY"] = (testpath/"registry.json").to_s
     ENV["AIB_CLAUDE_SETTINGS"] = (testpath/"claude-settings.json").to_s
-    ENV["AIB_GEMINI_SETTINGS"] = (testpath/"gemini-settings.json").to_s
     system bin/"aib", "init", testpath/"fixture"
     before_protocol = (testpath/"fixture/AGENTS.md").read
     before_agent = (testpath/"fixture/agent.yaml").read
