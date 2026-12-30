@@ -1,8 +1,8 @@
 class AiBarracks < Formula
   desc "Git-native AI agent workspace with session tracking and persistent memory"
   homepage "https://github.com/ai-barracks/ai-barracks"
-  url "https://github.com/ai-barracks/ai-barracks/archive/refs/tags/v1.18.1.tar.gz"
-  sha256 "b4a905adc580297eb118b78f46418735db8d9ff28ebea595a6fb991e8014bfb4"
+  url "https://github.com/ai-barracks/ai-barracks/archive/refs/tags/v1.19.0.tar.gz"
+  sha256 "4ada6376e834f59c787a35fc3e04a17f9f740a965b0406e6bc1c7688cc669e00"
   license "MIT"
 
   depends_on "jq"
